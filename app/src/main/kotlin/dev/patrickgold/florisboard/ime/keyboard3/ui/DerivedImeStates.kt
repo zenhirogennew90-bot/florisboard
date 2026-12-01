@@ -74,7 +74,7 @@ fun rememberDerivedEnabledState(
                         isPrimaryClipPastable
                     }
                     ImeActions.SelectAll.name -> {
-                        isRichInputEditor
+                        true
                     }
                     ImeActions.SwitchToNextSubtype.name -> {
                         isMultiLingual
